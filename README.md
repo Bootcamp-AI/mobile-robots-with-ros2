@@ -1,4 +1,4 @@
-# Mastering Autonomous Mobile Robots with ROS 2 
+# [Mastering Autonomous Mobile Robots with ROS 2](https://www.bootcampai.org/courses/mastering-robotic-ros2/)
 
 ## Table of Contents
 
